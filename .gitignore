@@ -1,0 +1,80 @@
+# Ignore by semantic role, not by file size: generated outputs, runtime
+# evidence, local IDE/user state, vendor docs/examples, and binary payloads
+# stay out; source, build definitions, and required templates stay in.
+
+# Local runtime state
+.device-pod/
+.state/
+.worktree/
+.tmp*/
+*.tmp
+*.log
+*.pid
+projects/**/captures/
+*.jsonl
+*.pcap
+*.pcapng
+*.b64
+
+# Vendor/reference payloads not needed for the D601-F103 source build
+docs/reference/厂商资料/
+projects/**/Middlewares/Arm-2D/examples/
+projects/**/Middlewares/Arm-2D/documentation/
+projects/**/Middlewares/Arm-2D/.github/
+projects/**/Middlewares/Arm-2D/.vscode/
+projects/**/Middlewares/Arm-2D/.git*
+projects/**/Middlewares/Arm-2D/Scripts/git/
+*.pdf
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.iso
+*.dll
+*.lib
+*.a
+*.exe
+*.so
+*.dylib
+
+# Keil/MDK generated output
+**/Output/
+**/Out/
+**/output/
+**/Objects/
+**/Listings/
+**/DebugConfig/
+**/RTE/
+*.o
+*.obj
+*.d
+*.dep
+*.crf
+*.lst
+*.lnp
+*.map
+*.htm
+*.build_log.htm
+*.axf
+*.elf
+*.hex
+*.bin
+*.bak
+*.uvguix
+*.uvguix.*
+*.uvoptx
+*.uvopt
+*.uvgui.*
+*.uvgui
+*.plg
+
+# Python/tool caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated/backup host tooling snapshots
+tools/*backup*
+tools/*.stage2-*
+tools/*.hwlab-upload-*
