@@ -4,7 +4,6 @@
 #include "./BSP/LED/led.h"
 #include "jsonrpc_handler.h"
 #include "d601_lcd.h"
-#include "d601_arm2d_demo.h"
 #include "d601_gpio.h"
 
 int main(void)
@@ -18,14 +17,11 @@ int main(void)
 
     d601_lcd_init();
     d601_gpio_init();
-    d601_arm2d_demo_show();
     printf("[D601-F103] LCD ID=0x%04X\r\n", (unsigned int)d601_lcd_get_id());
-    printf("[D601-F103] ARM-2D demo rendered\r\n");
     printf("[D601-F103] JSON-RPC ready on USART1 115200 8N1\r\n");
 
     while (1)
     {
         jsonrpc_process();
-        d601_arm2d_demo_task();
     }
 }
