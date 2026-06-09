@@ -18,12 +18,6 @@ projects/**/captures/
 
 # Vendor/reference payloads not needed for the D601-F103 source build
 docs/reference/厂商资料/
-projects/**/Middlewares/Arm-2D/examples/
-projects/**/Middlewares/Arm-2D/documentation/
-projects/**/Middlewares/Arm-2D/.github/
-projects/**/Middlewares/Arm-2D/.vscode/
-projects/**/Middlewares/Arm-2D/.git*
-projects/**/Middlewares/Arm-2D/Scripts/git/
 *.pdf
 *.zip
 *.7z

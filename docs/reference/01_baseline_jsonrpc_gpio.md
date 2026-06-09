@@ -40,7 +40,7 @@
 ..\..\User\d601_gpio.c
 ```
 
-启动文件 `projects/01_baseline/Drivers/CMSIS/Device/ST/STM32F1xx/Source/Templates/arm/startup_stm32f103xe.s` 的 `Stack_Size` 应保持为 `0x00001000`，避免 JSON-RPC 解析、响应构造和 ARM-2D 运行态叠加时栈空间过小。
+启动文件 `projects/01_baseline/Drivers/CMSIS/Device/ST/STM32F1xx/Source/Templates/arm/startup_stm32f103xe.s` 的 `Stack_Size` 应保持为 `0x00001000`，避免 JSON-RPC 解析、响应构造和后续显示任务叠加时栈空间过小。
 
 ## GPIO 划分
 

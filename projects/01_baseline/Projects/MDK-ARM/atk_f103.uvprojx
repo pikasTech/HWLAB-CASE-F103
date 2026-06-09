@@ -13,8 +13,8 @@
         <TargetCommonOption>
           <Device>STM32F103ZE</Device>
           <Vendor>STMicroelectronics</Vendor>
-          <PackID>Keil.STM32F1xx_DFP.2.3.0</PackID>
-          <PackURL>http://www.keil.com/pack/</PackURL>
+          <PackID>Keil.STM32F1xx_DFP.2.4.1</PackID>
+          <PackURL>https://www.keil.com/pack/</PackURL>
           <Cpu>IRAM(0x20000000,0x10000) IROM(0x08000000,0x80000) CPUTYPE("Cortex-M3") CLOCK(12000000) ELITTLE</Cpu>
           <FlashUtilSpec></FlashUtilSpec>
           <StartupFile></StartupFile>
@@ -183,6 +183,7 @@
             <RvdsVP>0</RvdsVP>
             <RvdsMve>0</RvdsMve>
             <RvdsCdeCp>0</RvdsCdeCp>
+            <nBranchProt>0</nBranchProt>
             <hadIRAM2>0</hadIRAM2>
             <hadIROM2>0</hadIROM2>
             <StupSel>8</StupSel>
@@ -336,7 +337,7 @@
               <MiscControls></MiscControls>
               <Define>USE_HAL_DRIVER,STM32F103xE</Define>
               <Undefine></Undefine>
-              <IncludePath>..\..\Drivers\CMSIS\Device\ST\STM32F1xx\Include;..\..\Drivers\STM32F1xx_HAL_Driver\Inc;..\..\Drivers\CMSIS\Include;..\..\Drivers\;..\..\User;..\..\Middlewares;..\..\Middlewares\Arm-2D\Port;..\..\Middlewares\Arm-2D\Library\Include</IncludePath>
+              <IncludePath>..\..\Drivers\CMSIS\Device\ST\STM32F1xx\Include;..\..\Drivers\STM32F1xx_HAL_Driver\Inc;..\..\Drivers\CMSIS\Include;..\..\Drivers\;..\..\User;..\..\Middlewares</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -376,7 +377,7 @@
           </LDads>
         </TargetArmAds>
       </TargetOption>
-            <Groups>
+      <Groups>
         <Group>
           <GroupName>Startup</GroupName>
           <Files>
@@ -414,11 +415,6 @@
               <FileName>d601_lcd.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\..\User\d601_lcd.c</FilePath>
-            </File>
-            <File>
-              <FileName>d601_arm2d_demo.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\..\User\d601_arm2d_demo.c</FilePath>
             </File>
             <File>
               <FileName>d601_comm_serial.c</FileName>
@@ -539,21 +535,6 @@
               <FileName>readme.txt</FileName>
               <FileType>5</FileType>
               <FilePath>..\..\readme.txt</FilePath>
-            </File>
-          </Files>
-        </Group>
-        <Group>
-          <GroupName>Middlewares/Arm-2D</GroupName>
-          <Files>
-            <File>
-              <FileName>arm_2d.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\..\Middlewares\Arm-2D\Library\Source\arm_2d.c</FilePath>
-            </File>
-            <File>
-              <FileName>arm_2d_draw.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\..\Middlewares\Arm-2D\Library\Source\arm_2d_draw.c</FilePath>
             </File>
           </Files>
         </Group>
