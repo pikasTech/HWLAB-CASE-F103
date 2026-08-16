@@ -1,0 +1,38 @@
+apiVersion: hwlab.dev/v0alpha1
+kind: Hwpod
+metadata:
+  uid: D601-WIN-HWLAB-CASE-F103
+  name: d601-win-hwlab-case-f103
+spec:
+  targetDevice:
+    board: HWLAB CASE F103
+    mcu: STM32F103
+  workspace:
+    path: "F:\\Work\\HWLAB-CASE-F103"
+    toolchain: keil-mdk
+    projectRoot: projects/01_baseline
+    keilProject: projects/01_baseline/Projects/MDK-ARM/atk_f103.uvprojx
+    keilTarget: USART
+    keilCliPath: "F:\\Work\\HWLAB-CASE-F103\\.agents\\skills\\keil\\keil-cli.py"
+    pythonCommand: "py -3"
+  debugProbe:
+    type: daplink
+    adapter: keil-adapter
+    programBackend: keil
+    probeUid: 95FFF39D3DB47E0D
+    plugin:
+      packageId: keil-adapter
+      version: 1.0.2
+      digest: sha256:2cb80608c9ac4569b3340ecc049369db1ce5a3ae80b6eee7fa9cd2db6c6587e8
+      commitId: 12c08f4a77dea2fc87f49f55f2ebbfaa1aba6974
+      subpath: packages/keil-adapter/plugin
+      entrypoint: bin/hwpod-keil
+  ioProbe:
+    uart:
+      id: uart/1
+      port: COM9
+      baudrate: 115200
+      backend: pyserial
+  nodeBinding:
+    nodeId: node-d601-f103-v2
+    nodeType: pc-host

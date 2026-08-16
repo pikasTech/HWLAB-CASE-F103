@@ -1,4 +1,4 @@
-﻿#include "d601_arm2d_demo.h"
+#include "d601_arm2d_demo.h"
 #include "d601_lcd.h"
 #include "stm32f1xx_hal.h"
 #include "arm_2d.h"
@@ -61,7 +61,10 @@ static void arm2d_draw_fps(uint16_t height)
 { }
 
 void d601_arm2d_demo_show(void)
-{ }
+{
+    uint16_t width;
+    uint16_t height;
+    uint16_t y;
 
     width = d601_lcd_get_width();
     height = d601_lcd_get_height();
@@ -85,8 +88,7 @@ void d601_arm2d_demo_show(void)
 }
 
 void d601_arm2d_demo_task(void)
-{ }
-
+{
     d601_arm2d_demo_show();
     ++s_fps_frame_count;
 }
